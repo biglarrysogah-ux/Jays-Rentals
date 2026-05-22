@@ -1,0 +1,6 @@
+{
+  "name": "Jay's Rentals",
+  "description": "Premium luxury car rental service in Ghana featuring an elite fleet and seamless booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
